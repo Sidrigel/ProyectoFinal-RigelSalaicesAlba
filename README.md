@@ -111,8 +111,7 @@ Después, ejecutar el cuaderno de principio a fin (`Kernel > Restart & Run All` 
 
 ## Referencias bibliográficas
 
-* Duan, N. (1983). Smearing Estimate: A Nonparametric Retransformation Method. *Journal of the American Statistical Association*, 78(383), 605–610.
-* Heckman, J. J. (1979). Sample Selection Bias as a Specification Error. *Econometrica*, 47(1), 153–161.
+Notas de Clase
 
 ---
 
