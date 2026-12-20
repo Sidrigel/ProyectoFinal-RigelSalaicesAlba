@@ -1,6 +1,6 @@
 # Efecto del presupuesto y la segmentación demográfica en el Costo por Clic (CPC) de campañas digitales: una corrección por selección de muestra
 
-**Econometría I — Facultad de Ciencias, UNAM**  
+**Econometría I — Facultad de Ciencias, UNAM Semestre 2017-1**  
 **Equipo:** Rigel Salaices Alba
 
 ---
